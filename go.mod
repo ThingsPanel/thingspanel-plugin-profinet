@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/profinet
+module github.com/ThingsPanel/thingspanel-plugin-profinet
 
 go 1.22
 

@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/profinet/internal/s7fixture"
+	"github.com/ThingsPanel/thingspanel-plugin-profinet/internal/s7fixture"
 )
 
 func main() {
